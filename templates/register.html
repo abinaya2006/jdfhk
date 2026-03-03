@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block body %}
+
+<h1>Register</h1>
+{% with messages=get_flashed_messages()%}
+    {% if messages %}
+        {%for msg in messages %}
+            <p>{{msg}}</p>
+        {% endfor %}
+    {% endif %}
+{% endwith %}
+<form  method="post">
+    <input type="text" name="username"  placeholder="username" required>
+    
+    <input type="password" name="passw"  placeholder="enter the password" required>
+    <input type="submit" value="register" name="sub" id="sub">
+</form>
+
+{% endblock %}
